@@ -1,0 +1,19 @@
+{
+  "name": "Relicbound",
+  "short_name": "Relicbound",
+  "description": "A first-person roguelike about a relic that never stays in your hands.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05060a",
+  "theme_color": "#07080c",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
